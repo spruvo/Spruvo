@@ -1,7 +1,7 @@
-# Nestjs specific
-/dist
-/node_modules
-/build
+# Dependencies and build outputs
+dist/
+node_modules/
+build/
 /tmp
 
 # Logs
@@ -22,3 +22,6 @@ lerna-debug.log*
 # temp directory
 .temp
 .tmp
+
+# Other
+.DS_Store
